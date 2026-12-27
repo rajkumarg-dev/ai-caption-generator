@@ -1,0 +1,13 @@
+{
+  "name": "CaptionCraft AI",
+  "short_name": "CaptionCraft",
+  "description": "AI-style caption, hook, hashtag and short-video script idea generator for creators.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#120826",
+  "theme_color": "#120826",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
